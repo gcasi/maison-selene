@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://example.com/chambres/</loc><priority>0.9</priority></url>
+  <url><loc>https://example.com/contact/</loc><priority>0.9</priority></url>
+  <url><loc>https://example.com/seminaires-reunions/</loc><priority>0.8</priority></url>
+  <url><loc>https://example.com/receptions-mariages/</loc><priority>0.8</priority></url>
+  <url><loc>https://example.com/restaurant-petit-dejeuner/</loc><priority>0.7</priority></url>
+  <url><loc>https://example.com/acces-parking/</loc><priority>0.7</priority></url>
+  <url><loc>https://example.com/tourisme-besancon/</loc><priority>0.6</priority></url>
+  <url><loc>https://example.com/galerie-photos/</loc><priority>0.6</priority></url>
+  <url><loc>https://example.com/spa-bien-etre/</loc><priority>0.4</priority></url>
+  <url><loc>https://example.com/mentions-legales/</loc><priority>0.2</priority></url>
+</urlset>

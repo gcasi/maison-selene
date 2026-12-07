@@ -1,0 +1,9 @@
+# Fichiers système Windows / macOS / OneDrive
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+
+# Éditeurs
+.vscode/
+.idea/
